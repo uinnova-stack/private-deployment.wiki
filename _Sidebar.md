@@ -4,10 +4,15 @@
 * [技术架构](https://github.com/uinnova-stack/private-deployment/wiki/%E6%8A%80%E6%9C%AF%E6%9E%B6%E6%9E%84)
 
 ## 部署文档
-* [单机部署配置与架构](https://github.com/uinnova-stack/private-deployment/wiki/%E5%8D%95%E6%9C%BA%E9%83%A8%E7%BD%B2%E9%85%8D%E7%BD%AE%E4%B8%8E%E6%9E%B6%E6%9E%84)
-   * 
+* 单机模式
+   * [单机部署配置](https://github.com/uinnova-stack/private-deployment/wiki/%E5%8D%95%E6%9C%BA%E9%83%A8%E7%BD%B2%E9%85%8D%E7%BD%AE)
+   * [单机部署文档]（待完善）
 
-* 集群模式（待补充）
+* 集群模式（待完善）
+
+* 代理访问（待完善）
+
+* 系统运维（待完善）
 
 ## 其他
 
