@@ -16,6 +16,7 @@
 * 系统运维（待完善）
 
 * 介质下载
+   * [产品版本下载](https://github.com/uinnova-stack/private-deployment/wiki/%E4%BA%A7%E5%93%81%E7%89%88%E6%9C%AC%E4%B8%8B%E8%BD%BD)
 
 ## 其他
 
