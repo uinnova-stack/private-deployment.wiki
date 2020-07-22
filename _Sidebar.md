@@ -7,6 +7,7 @@
 * 单机模式
    * [单机部署配置](https://github.com/uinnova-stack/private-deployment/wiki/%E5%8D%95%E6%9C%BA%E9%83%A8%E7%BD%B2%E9%85%8D%E7%BD%AE)
    * [单机部署文档](https://github.com/uinnova-stack/private-deployment/wiki/%E5%8D%95%E6%9C%BA%E9%83%A8%E7%BD%B2%E6%96%87%E6%A1%A3)
+   * [非root部署]（待完善）
 
 * 集群模式（待完善）
 
